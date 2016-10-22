@@ -15,7 +15,8 @@ Starting toying around with ROS robots :D
 
 - Flash it.
 
-- Re-plug it again and edit the 
+- Re-plug it again and edit the `ev3dev.txt` file, uncomment `cdc_only=true
+` line. This will enable the USB communication.
 
 - Plug the SD card into EV3
 
@@ -24,5 +25,7 @@ Starting toying around with ROS robots :D
 - Turn on EV3.
 
 - Follow [this link](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/) to enable EV3 <-> laptop communication.
+
+- You should be able to ping `ev3`!
 
 You're ready to go!
