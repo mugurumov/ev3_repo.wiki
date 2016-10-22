@@ -29,3 +29,7 @@ Starting toying around with ROS robots :D
 - You should be able to ping `ev3`!
 
 You're ready to go!
+
+## Bluetooh
+
+I haven't been able to connect through bt, a error message prints constantly. So I'll try to plug a Wifi dongle to get rid off usb cables.
